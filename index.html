@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Background Decorative Blur Glows -->
+  <div class="blur-glow glow-1"></div>
+  <div class="blur-glow glow-2"></div>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo"><span class="brand-code">&lt;</span>Mahesh<span class="highlight">Portfolio</span><span class="brand-code">/&gt;</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-content fade-in">
+        <div class="status-badge">
+          <span class="status-dot"></span> Available for Opportunities
+        </div>
+        <h1>Crafting Modern <br><span class="gradient-text">Web Experiences</span></h1>
+        <p class="hero-description">
+          Computer Science undergrad specializing in full-stack frontend engineering, performance optimization, and clean UI/UX designs.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn primary-btn">Explore Work <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn secondary-btn">Let's Connect</a>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="section-header fade-in">
+        <span class="subtitle">Get To Know Me</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="glass-card about-card fade-in">
+        <p>
+          I am a passionate developer focused on building scalable, accessible, and fast web applications. My foundation spans frontend design systems, algorithms, state management, and modern JavaScript architectures[cite: 1].
+        </p>
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <span class="highlight-num">10+</span>
+            <span class="highlight-label">Completed Projects</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num">B.Tech</span>
+            <span class="highlight-label">Computer Science Specialization</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num">100%</span>
+            <span class="highlight-label">Clean Code Commitment</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="section-header fade-in">
+        <span class="subtitle">Core Competencies</span>
+        <h2>Skills & Tech Stack</h2>
+      </div>
+      <div class="skills-grid fade-in">
+        <div class="glass-card skill-card">
+          <i class="fab fa-html5 skill-icon"></i>
+          <h3>HTML5 / CSS3</h3>
+          <p>Semantic markup, Flexbox, Grid, animations, and responsive standards[cite: 1].</p>
+        </div>
+        <div class="glass-card skill-card">
+          <i class="fab fa-js-square skill-icon"></i>
+          <h3>JavaScript (ES6+)</h3>
+          <p>Asynchronous programming, DOM manipulation, APIs, and modern ES features[cite: 1].</p>
+        </div>
+        <div class="glass-card skill-card">
+          <i class="fab fa-react skill-icon"></i>
+          <h3>React</h3>
+          <p>Component-based architecture, hooks, state management, and client routing.</p>
+        </div>
+        <div class="glass-card skill-card">
+          <i class="fab fa-python skill-icon"></i>
+          <h3>Python</h3>
+          <p>Data structures, automation scripting, and backend API prototyping.</p>
+        </div>
+        <div class="glass-card skill-card">
+          <i class="fab fa-git-alt skill-icon"></i>
+          <h3>Git & GitHub</h3>
+          <p>Version control, feature branching, code reviews, and CI/CD pipelines[cite: 1].</p>
+        </div>
+        <div class="glass-card skill-card">
+          <i class="fas fa-palette skill-icon"></i>
+          <h3>UI/UX & Mobile</h3>
+          <p>Pixel-perfect implementation, accessibility (a11y), and mobile-first design[cite: 1].</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="section-header fade-in">
+        <span class="subtitle">Featured Work</span>
+        <h2>Projects</h2>
+      </div>
+      <div class="projects-grid fade-in">
+        <!-- Project 1 -->
+        <div class="glass-card project-card">
+          <div class="project-content">
+            <div class="project-tag">Frontend / API</div>
+            <h3>CryptoPulse Tracker</h3>
+            <p>Real-time cryptocurrency monitoring platform with interactive line charts, watchlist persistence, and coin comparisons[cite: 1].</p>
+            <div class="tech-stack">
+              <span>React</span><span>Recharts</span><span>REST API</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" class="action-btn"><i class="fab fa-github"></i> Code</a>
+              <a href="#" class="action-btn primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="glass-card project-card">
+          <div class="project-content">
+            <div class="project-tag">Web App</div>
+            <h3>MoodMap Journal</h3>
+            <p>A mood tracking application featuring a GitHub-style activity calendar heatmap, IndexedDB storage, and frequency word cloud[cite: 1].</p>
+            <div class="tech-stack">
+              <span>JavaScript</span><span>IndexedDB</span><span>CSS Grid</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" class="action-btn"><i class="fab fa-github"></i> Code</a>
+              <a href="#" class="action-btn primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section">
+      <div class="glass-card resume-card fade-in">
+        <h2>Interested in working together?</h2>
+        <p>Check out my detailed academic credentials, technical qualifications, and software project experience[cite: 1].</p>
+        <a href="#" download class="btn primary-btn"><i class="fas fa-file-download"></i> Download Full Resume</a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="section-header fade-in">
+        <span class="subtitle">Get In Touch</span>
+        <h2>Contact Me</h2>
+      </div>
+      <div class="glass-card contact-card fade-in">
+        <form class="contact-form">
+          <div class="input-row">
+            <div class="input-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="John Doe" required>
+            </div>
+            <div class="input-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" placeholder="john@example.com" required>
+            </div>
+          </div>
+          <div class="input-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project or inquiry..." required></textarea>
+          </div>
+          <button type="submit" class="btn primary-btn submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Developer Portfolio. Crafted with HTML, CSS, and JS[cite: 1].</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
